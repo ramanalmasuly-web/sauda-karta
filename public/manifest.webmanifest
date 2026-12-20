@@ -1,0 +1,30 @@
+{
+  "id": "./",
+  "name": "Сауда картасы",
+  "short_name": "Сауда",
+  "description": "Шымкент, Жетісай, Мақтаарал: дүкендер, бағалар, сауда анализі",
+  "lang": "kk",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1f5f5",
+  "theme_color": "#0b3b45",
+  "icons": [
+    {
+      "src": "icons/192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/mask.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

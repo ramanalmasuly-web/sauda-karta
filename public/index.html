@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b3b45">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple.png">
+<meta name="apple-mobile-web-app-title" content="Сауда">
+<title>Сауда картасы: Шымкент және Жетісай</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path d='M1 6 3 1h10l2 5v1H1zM2 8h12v7H2z' fill='%230b5c6b'/></svg>">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="vendor/cluster/MarkerCluster.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Сауда картасы</h1>
+  <nav id="tabs" role="tablist">
+    <button role="tab" data-tab="map">Карта</button>
+    <button role="tab" data-tab="advice">Сауда анализі</button>
+    <button role="tab" data-tab="types">Барлық түрлер</button>
+    <button role="tab" data-tab="compare">Салыстыру</button>
+    <button role="tab" data-tab="markets">Базарлар</button>
+    <button role="tab" data-tab="prices">Бағалар</button>
+    <button role="tab" data-tab="import">Қытайдан әкелу</button>
+    <button role="tab" data-tab="news">Жаңалық</button>
+    <button role="tab" data-tab="mine">Менің дерегім</button>
+  </nav>
+  <div id="refresh"><span id="upd"></span><button id="btnInstall" hidden>Орнату</button><button id="btnRefresh">Жаңарту</button></div>
+</header>
+<main>
+  <section id="tab-map" class="tab">
+    <aside id="side">
+      <input id="search" type="search" placeholder="Дүкен не тауар іздеу: гүл, киім, нан" aria-label="Іздеу">
+      <div class="seg" id="areas"></div>
+      <div class="pick"><select id="quarter" aria-label="Шағын аудан не ауыл"></select><button id="btnQuarter" hidden>Осы маңды талдау</button></div>
+      <div id="chips" aria-label="Сауда түрлері"></div>
+      <div id="subs" hidden></div>
+      <details id="more"><summary>Барлық түр мен сүзгі</summary>
+        <label class="ovl"><input type="checkbox" id="showOv" checked> Тексерілмеген қосымша дүкендерді көрсету</label>
+        <div id="filters"></div></details>
+      <div class="bar"><b id="listhead"></b><span id="count"></span></div>
+      <ul id="list"></ul>
+    </aside>
+    <div id="mapwrap">
+      <div id="map"></div>
+      <div id="maptools">
+        <button id="btnFilter" class="only-mobile">Сүзгі</button>
+        <button id="btnAnalyse" aria-pressed="false">Орынды талдау</button>
+        <button id="btnAdd" aria-pressed="false">Нүкте қосу</button>
+      </div>
+      <div id="panel" hidden></div>
+    </div>
+  </section>
+  <section id="tab-advice" class="tab page" hidden></section>
+  <section id="tab-types" class="tab page" hidden></section>
+  <section id="tab-compare" class="tab page" hidden></section>
+  <section id="tab-markets" class="tab page" hidden></section>
+  <section id="tab-prices" class="tab page" hidden></section>
+  <section id="tab-import" class="tab page" hidden></section>
+  <section id="tab-news" class="tab page" hidden></section>
+  <section id="tab-mine" class="tab page" hidden></section>
+</main>
+<div id="toast" role="status" hidden></div>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="vendor/cluster/leaflet.markercluster.js"></script>
+<script src="types.js"></script>
+<script src="niches.js"></script>
+<script src="app.js"></script>
+<script src="advice.js"></script>
+</body>
+</html>
