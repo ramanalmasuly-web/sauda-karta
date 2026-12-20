@@ -1,0 +1,229 @@
+{
+  "checked": "2026-12-20",
+  "population": {
+    "shymkent": 1294050,
+    "zhetisay": 182836,
+    "maqtaaral": 127384,
+    "date": "2026-01-01",
+    "src": "https://www.citypopulation.de/en/kazakhstan/admin/"
+  },
+  "marketCount": {
+    "text": "Ресми дерек бойынша Шымкентте 2025 жылғы тамызда 19 сауда базары болған. 2026 жылғы жаңалықта 17 базар делінеді. Картада базардан көбірек нүкте тұр, себебі автобазар мен жеке павильондар да белгіленген.",
+    "src": [
+      "https://www.gov.kz/memleket/entities/mti/press/news/details/1054740?lang=ru",
+      "https://www.inform.kz/ru/dva-rinka-shimkenta-dolzhni-zavershit-modernizatsiyu-dokontsa-goda-fb9f880d"
+    ]
+  },
+  "markets": [
+    {
+      "match": "верхний|qyrgy|қырғы",
+      "area": "shymkent",
+      "text": "Орталық Қырғы базар. Зергерлік, трикотаж, көкөніс және киім павильондары бар, жерасты тұрағы салынған.",
+      "date": "2025-08",
+      "src": "https://www.gov.kz/memleket/entities/mti/press/news/details/1054740?lang=ru"
+    },
+    {
+      "match": "авто-?н[ұу]р|^62/[78]$",
+      "area": "shymkent",
+      "text": "Авто-Нұр базары. Жаңғыртылып жатқан, киім павильоны да бар.",
+      "date": "2025-08",
+      "src": "https://www.gov.kz/memleket/entities/mti/press/news/details/1054740?lang=ru"
+    },
+    {
+      "match": "крытый|жабық",
+      "area": "shymkent",
+      "text": "Жабық базар. 2025 жылы жаңғыртудан өтіп жатқан базарлардың бірі.",
+      "date": "2025-08",
+      "src": "https://www.gov.kz/memleket/entities/mti/press/news/details/1054740?lang=ru"
+    },
+    {
+      "match": "к[уү]лпаршын",
+      "area": "zhetisay",
+      "text": "Жетісайдың орталық базары. 2022 жылы өртенген: 600-ден астам саудагер, 1000-нан астам сауда орны зардап шеккен, кейін қайта салына бастаған.",
+      "date": "2022-09",
+      "src": "https://www.gov.kz/memleket/entities/ontustik/press/news/details/421031?lang=kk"
+    }
+  ],
+  "news": [
+    {
+      "area": "shymkent",
+      "date": "2026-12-02",
+      "state": "Ашылды",
+      "title": "TURAN супермаркеті (қаладағы бесіншісі)",
+      "text": "Терискей, Север ш/а, 19. Тәулік бойы жұмыс істейді: азық-түлік, көкөніс, ет, балық, наубайхана, дайын тамақ.",
+      "src": "https://otyrar.kz/2026/12/pyatyj-supermarket-turan-otkrylsya-v-shymkente/"
+    },
+    {
+      "area": "shymkent",
+      "date": "2026-06-18",
+      "state": "Ашылды",
+      "title": "Гүл аллеясы, «Астана» шағын ауданы",
+      "text": "Гүл сататын павильондар, 3 000 м². Шамамен 1 млрд теңге жеке инвестиция салынған.",
+      "src": "https://otyrar.kz/2026/06/novaya-alleya-czvetov-stanet-ukrasheniem-mikrorajona-%C2%ABastana%C2%BB/"
+    },
+    {
+      "area": "shymkent",
+      "date": "2026-12-11",
+      "state": "Жоспарда, 2027",
+      "title": "Mol Market, Shymkent Plaza ішінде",
+      "text": "Балғын азық-түлік галереясы. Орталықта қазір 56 дүкен, 13 дүңгіршек бар.",
+      "src": "https://forbes.kz/articles/shymkent-plaza-desyat-let-v-istorii-sovremennogo-shymkenta-f5e492"
+    },
+    {
+      "area": "shymkent",
+      "date": "2026-10-23",
+      "state": "Жоспарда, 2028",
+      "title": "Shymkent Mall, Нұрсәт ауданы",
+      "text": "Гастроорталығы бар жаңа сауда орталығы. Ашылуы 2028 жылдың екінші жартысына жоспарланған.",
+      "src": "https://kz.kursiv.media/2026-10-23/devy-kak-budet-vyglyadet-novyj-trcz-s-gastroczentrom-v-shymkente/"
+    },
+    {
+      "area": "zhetisay",
+      "date": "2025-08-25",
+      "state": "Салынып жатқан",
+      "title": "Grand Park Zhetisay базары",
+      "text": "3,42 гектар, 700 сауда орны. Құрылысы 2023 жылдың соңында басталған. Қазір ашылған-ашылмағанын жергілікті жерден сұрап біліңіз.",
+      "src": "https://www.gov.kz/memleket/entities/ontustik/press/news/details/1056255?lang=kk"
+    },
+    {
+      "area": "zhetisay",
+      "date": "2026-02-03",
+      "state": "Жоспарда",
+      "title": "«Жетісай» индустриялық аймағы, Асықата",
+      "text": "59 гектар. Сүт зауыты, иірілген жіп фабрикасы, мақта өңдеу жоспарланған. Жұмыс орны ашылса, маңайдағы сұраныс та өседі.",
+      "src": "https://www.gov.kz/memleket/entities/ontustik/press/news/details/1154110?lang=kk"
+    },
+    {
+      "area": "maqtaaral",
+      "date": "2026-04-03",
+      "state": "Мәлімет",
+      "title": "Мақтаарал ерте қырыққабаты",
+      "text": "2026 жылға 1 404 га көкөніс жоспарланған, оның 1 016 гектары қырыққабат. Сәуірде шаруа бағасы келісіне 200 ₸ болған, өнім Ресей мен Беларуське кетеді.",
+      "src": "https://www.gov.kz/memleket/entities/turkestan-maktaaral/press/news/details/1193542?lang=kk"
+    }
+  ],
+  "supply": [
+    {
+      "title": "Қорғас орталығы (МЦПС): өзіңіз барып алу",
+      "text": "Бір адам айына бір рет 500 еуроға және 25 кг-ға дейін бажсыз алып шыға алады, бірақ бұл тек жеке қолдануға арналған. Артығына әр кг үшін 4 еуро және (немесе) құнының 30%-ы төленеді. Кіру билеті 3 000 ₸, жүк тасымалы 130 ₸/кг.",
+      "warn": "Сатуға арналған партияны бұл жеңілдікпен әкелуге болмайды. Сайттағы мәлімет бойынша, орталықтан Қазақстанға жүк көлігімен импорт рәсімдеуге тыйым салынған. Барар алдында кеденнен нақтылаңыз.",
+      "src": "https://shopomania.kz/shopping/282-mcps-horgos-bazar-tovary-ceny-torgovye-centry-kak-doehat.html"
+    },
+    {
+      "title": "Қытайдан карго арқылы Шымкентке",
+      "text": "Жарнамаланған ең төмен бағалар: 0,8 $/кг (Eagleway) және 1,5 $/кг, 20 кг-нан бастап (ChinaCargo). Автокөлікпен шамамен 7–25 күн, теміржолмен 25–45 күн.",
+      "warn": "Бұл «...бастап» деген баға. Нақты бағаға кедендік төлем, қаптама, сақтандыру кіре ме, соны және қандай құжат беретінін жазбаша сұраңыз.",
+      "src": "https://eagleway.kz/kargo-kitai-shymkent",
+      "src2": "https://chinacargo.kz/dostavka-iz-kitaya-v-shymkent"
+    },
+    {
+      "title": "Салық, 2026 жылғы ереже",
+      "text": "Бөлшек салық режимі жойылған. Оңайлатылған декларация ставкасы 2026 жылы Шымкентте, Жетісай мен Мақтаарал аудандарында түсімнің 2%-ы (жалпы ставка 4%). ҚҚС 16%, импортқа да қатысты.",
+      "warn": "2027 жылғы ставка табылмады. Бастамас бұрын салық басқармасынан (1414) тексеріңіз.",
+      "src": "https://esepro.kz/blog/uproshchenka-dlya-ip-too-2026/",
+      "src2": "https://pro1c.kz/articles/prochee/aktualnyy-spisok-maslikhatov-ponizivshikh-stavku-po-snr-na-osnove-uproshchennoy-deklaratsii/"
+    },
+    {
+      "title": "Таңбалау (Data Matrix код)",
+      "text": "Аяқкиім 2021 жылғы 1 қарашадан, мотор майы 2026 жылғы 1 ақпаннан міндетті. Киім мен тоқыма 2027 жылғы 31 наурыздан басталады, екі кезеңмен енгізіледі.",
+      "warn": "Мерзімі бірнеше рет ауысқан. Қалдық тауармен не істеу керегі туралы көздер әртүрлі жазады, ресми бұйрықты тексеріңіз.",
+      "src": "https://kz.kursiv.media/2026-12-02/fvfv-sroki-markirovki-odezhdy-v-kazahstane-perenesli-na-mart-2027-goda/",
+      "src2": "https://moriarty.kz/news/kazahstan-rasshirit-markirovku-do-148-kategorij-tovarov/"
+    }
+  ],
+  "flowers": {
+    "date": "2026 жылғы қазан–қараша",
+    "src": [
+      "https://shymkent.dostavka-cvetov24.kz/tcat/tsvety-poshtuchno/",
+      "https://shymkent.loveflowers.kz/tcat/tsvety-poshtuchno/",
+      "https://shymkent.ultraflowers.kz/tcat/tsvety-poshtuchno/rozy-ekvador/"
+    ],
+    "items": [
+      [
+        "Раушан, Ресей",
+        780,
+        780
+      ],
+      [
+        "Раушан, Эквадор",
+        960,
+        960
+      ],
+      [
+        "Раушан, Кения",
+        960,
+        960
+      ],
+      [
+        "Раушан, Голландия",
+        960,
+        1080
+      ],
+      [
+        "Қызғалдақ",
+        960,
+        960
+      ],
+      [
+        "Қалампыр",
+        980,
+        980
+      ],
+      [
+        "Түймедақ",
+        920,
+        920
+      ],
+      [
+        "Бұталы хризантема",
+        1380,
+        1380
+      ],
+      [
+        "Гипсофила",
+        1720,
+        1720
+      ],
+      [
+        "Лалагүл",
+        4200,
+        4200
+      ]
+    ]
+  },
+  "economy": {
+    "sum": "Адамдар тамаққа көбірек, киім-техникаға азырақ жұмсап жатыр, ал арзан тауарды шетел сайтынан өздері алады. Сондықтан қымбат, сәнге тәуелді тауардан гөрі күнде керек, арзан, бірден қолға тиетін зат қауіпсіздеу.",
+    "items": [
+      {
+        "t": "Тамақ +12,2%, басқа тауар +1,3%",
+        "x": "Бөлшек сауданың бағаның өсуін алып тастағандағы өзгерісі. Азық-түлік емес тауардың сатылымы өспей тұр деуге болады.",
+        "d": "2026 жылғы қаңтар–қараша",
+        "src": "https://kz.kursiv.media/2026-12-15/kaye-kazahstanczy-stali-aktivnee-pokupat-produkty-chem-odezhdu-i-tehniku/"
+      },
+      {
+        "t": "Нақты жалақы 1,6% азайды",
+        "x": "Бесінші тоқсан қатарынан төмендеп келеді. Адам қымбат затты кейінге қалдырады.",
+        "d": "2026 жылғы 3-тоқсан",
+        "src": "https://finratings.kz/news/18059-na-chiom-kazakhstantsy-mogut-ekonomit-iz-za-padeniia-realnykh-zarplat/"
+      },
+      {
+        "t": "Тұтыну несиесі 3,9% азайды",
+        "x": "Бөліп төлеуге алынатын техника мен жиһазға сұраныс әлсірейді.",
+        "d": "2026 жылғы қаңтар–қазан",
+        "src": "https://finratings.kz/news/18059-na-chiom-kazakhstantsy-mogut-ekonomit-iz-za-padeniia-realnykh-zarplat/"
+      },
+      {
+        "t": "Шетел сайттарынан сатып алу +50%",
+        "x": "Temu, 1688 сияқты сайттардан қазақстандықтар 2025 жылы 1,15 трлн теңгеге тауар алған. Сіздің артықшылығыңыз: тауарды бірден көріп, ұстап, сол күні алу.",
+        "d": "2025 жыл",
+        "src": "https://finratings.kz/news/17884-torgovlia-v-kazakhstane-zabuksovala-pokupateli-ukhodiat-na-kitaiskie-marketpleisy/"
+      },
+      {
+        "t": "Базар мен жеке кәсіпкер саудасы +8,4%",
+        "x": "Ірі сауда компанияларынан (+3%) жылдам өсіп тұр. Базар әлі де жақсы алаң.",
+        "d": "2026 жылғы қаңтар–қараша",
+        "src": "https://kz.kursiv.media/2026-12-15/kaye-kazahstanczy-stali-aktivnee-pokupat-produkty-chem-odezhdu-i-tehniku/"
+      }
+    ]
+  }
+}
