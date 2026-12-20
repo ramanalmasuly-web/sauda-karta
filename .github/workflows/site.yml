@@ -1,0 +1,54 @@
+# Күн сайын деректі жаңартып, сайтты қайта шығарады
+name: site
+on:
+  schedule:
+    - cron: '23 20 * * *' # Шымкент уақытымен 01:23
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: site
+  cancel-in-progress: false
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      # Шикі карта дерегі үлкен, сондықтан репозиторийге емес, кэшке сақталады
+      - uses: actions/cache@v6
+        if: github.event_name != 'push'
+        with:
+          path: data/raw
+          key: raw-${{ github.run_id }}
+          restore-keys: raw-
+      # Бір көз істемей қалса, сол бөліктің ескі дерегі қалады
+      - name: Деректі жаңарту
+        if: github.event_name != 'push'
+        run: node scripts/refresh.mjs
+      - run: node scripts/build-web.mjs
+      - name: Жаңа деректі сақтау
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/places.json data/prices.json data/changes.json data/trade.json
+          git diff --cached --quiet || { git commit -m "Дерек жаңарды"; git pull --rebase origin main; git push origin HEAD:main; }
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v5
