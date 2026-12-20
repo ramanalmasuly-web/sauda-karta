@@ -1,0 +1,1 @@
+{"name":"sauda-karta","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node server.mjs","refresh":"node scripts/refresh.mjs"},"dependencies":{"hyparquet":"^1.35.2","hyparquet-compressors":"^1.1.5","leaflet":"^1.9.4","leaflet.markercluster":"^1.5.3"}}
